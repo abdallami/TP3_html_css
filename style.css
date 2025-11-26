@@ -41,12 +41,14 @@ main{
     background-color:#ffffff1c;
     outline: none;
     border: 1px solid #e2cece;
+    
 }
 
 
 .text:hover{
   color:black;
   border: 2px solid rgba(10, 74, 211, 0.863);
+    transition:0.5s;
   
 }
 .text:focus{
@@ -80,6 +82,7 @@ main{
 .bt:hover{
     color: rgb(0, 255, 76);
     background-color: #fff;
+    transition:0.5s;
 }
 
 footer{
