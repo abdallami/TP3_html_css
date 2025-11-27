@@ -17,6 +17,7 @@ header{
 li:hover{
     background-color: #dfcccc63;
     border-radius: 30px;
+    tansition:0.5;
 
 
 }
